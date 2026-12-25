@@ -1,0 +1,126 @@
+{
+  "validation": {
+    "sha256": "bde4924ab4a0a49c5ce66918e5afa35511b49996ea502b9cdbf4b964736ad893",
+    "rows": 20000,
+    "columns": 27,
+    "missing_values": 0,
+    "duplicate_rows": 0,
+    "occupations": [
+      "Professional",
+      "Retired",
+      "Self_Employed",
+      "Student"
+    ],
+    "city_tiers": [
+      "Tier_1",
+      "Tier_2",
+      "Tier_3"
+    ],
+    "max_accounting_identity_diff": 8.731149137020111e-11,
+    "rent_ratios_by_tier": {
+      "Tier_1": {
+        "expected": 0.3,
+        "mean": 0.29999999999999993,
+        "max_abs_error": 1.1102230246251565e-16
+      },
+      "Tier_2": {
+        "expected": 0.2,
+        "mean": 0.20000000000000007,
+        "max_abs_error": 8.326672684688674e-17
+      },
+      "Tier_3": {
+        "expected": 0.15,
+        "mean": 0.14999999999999997,
+        "max_abs_error": 5.551115123125783e-17
+      }
+    },
+    "negative_disposable_income_rows": 112,
+    "income_stats": {
+      "min": 1301.1873325549093,
+      "median": 30185.383480282784,
+      "mean": 41585.49610420809,
+      "max": 1079728.3735172302,
+      "skewness": 4.232802978121454
+    },
+    "disposable_income_stats": {
+      "min": -5400.788673360352,
+      "median": 7224.890977260686,
+      "mean": 10647.367256729376,
+      "max": 377060.2184816983
+    },
+    "unobserved_expense_ratios": {
+      "Groceries": {
+        "min": 0.10000078853730171,
+        "q25": 0.11265299724493226,
+        "median": 0.12541811346919646,
+        "q75": 0.13783036799216536,
+        "max": 0.14999946924131075,
+        "std": 0.014437663296821744
+      },
+      "Transport": {
+        "min": 0.05000019715992806,
+        "q25": 0.05755594360571504,
+        "median": 0.06497191528874419,
+        "q75": 0.07242408848981134,
+        "max": 0.07999948954197557,
+        "std": 0.008640347657357838
+      },
+      "Utilities": {
+        "min": 0.040000223685800626,
+        "q25": 0.050122170848357836,
+        "median": 0.06016684379472107,
+        "q75": 0.07013691391442259,
+        "max": 0.0799991704567457,
+        "std": 0.011569072743036599
+      },
+      "Healthcare": {
+        "min": 0.030000045963652366,
+        "q25": 0.034953297294372715,
+        "median": 0.03993793884079862,
+        "q75": 0.044945262852481946,
+        "max": 0.04999859538286307,
+        "std": 0.00578501291044446
+      }
+    }
+  },
+  "occupation_counts": {
+    "Retired": 5019,
+    "Professional": 5011,
+    "Student": 5003,
+    "Self_Employed": 4967
+  },
+  "city_tier_counts": {
+    "Tier_2": 10068,
+    "Tier_1": 5934,
+    "Tier_3": 3998
+  },
+  "dependents_counts": {
+    "0": 4061,
+    "1": 3961,
+    "2": 3968,
+    "3": 4018,
+    "4": 3992
+  },
+  "age_range": [
+    18,
+    64
+  ],
+  "negative_di_by_tier": {
+    "Tier_1": 112
+  },
+  "negative_di_with_loan": 112,
+  "di_ratio_stats": {
+    "min": -0.062377785479980116,
+    "q05": 0.08156398027018895,
+    "median": 0.2648873891244256,
+    "mean": 0.2551216695457184,
+    "q95": 0.3987828950034843,
+    "max": 0.5065036863655287
+  },
+  "figures": [
+    "eda_income_and_disposable.png",
+    "eda_expense_ratios_by_tier.png",
+    "eda_disposable_ratio_by_group.png",
+    "eda_correlation_heatmap.png"
+  ]
+}

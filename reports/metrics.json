@@ -1,0 +1,333 @@
+{
+  "selected_model": "WeightedEnsemble",
+  "cv_metrics": {
+    "di_r2": 0.989082729921743,
+    "di_mae": 717.9833492200714,
+    "di_rmse": 1204.7666497942118,
+    "di_medae": 407.3569691597038,
+    "ef_mae": 4307.9000953204295,
+    "ef_mape": 2.365482123588446,
+    "ef_medape": 2.0272197666872045
+  },
+  "test_metrics": {
+    "di_r2": 0.9906789105425476,
+    "di_mae": 705.5426286816867,
+    "di_rmse": 1210.937266600688,
+    "di_medae": 402.70180849220264,
+    "ef_mae": 4233.255772090121,
+    "ef_mape": 2.3596163624984,
+    "ef_medape": 2.0196933890901936
+  },
+  "conformal": {
+    "alpha": 0.2,
+    "q_80": 0.028019972227193015,
+    "test_di_coverage": 0.80425,
+    "test_ef_coverage": 0.80425,
+    "mean_ef_interval_width": 13836.070643936813
+  },
+  "acceptance_checks": {
+    "di_r2_ge_0_975": true,
+    "ef_mape_le_3_0": true,
+    "no_leakage_r2_le_0_995": true
+  },
+  "subgroups": {
+    "by_city_tier": {
+      "Tier_1": {
+        "di_r2": 0.977295555151774,
+        "di_mae": 708.6327375027014,
+        "di_rmse": 1210.705373916087,
+        "di_medae": 402.5947309422627,
+        "ef_mae": 4251.7964250162095,
+        "ef_mape": 2.1051725534617005,
+        "ef_medape": 1.8422456871760786,
+        "count": 1230
+      },
+      "Tier_2": {
+        "di_r2": 0.9921664619140004,
+        "di_mae": 710.4799626137928,
+        "di_rmse": 1256.157076962378,
+        "di_medae": 396.20980012617883,
+        "ef_mae": 4262.879775682758,
+        "ef_mape": 2.3985608667612404,
+        "ef_medape": 2.0466157799528206,
+        "count": 1996
+      },
+      "Tier_3": {
+        "di_r2": 0.9926542914345452,
+        "di_mae": 687.8995377536095,
+        "di_rmse": 1086.0779454518643,
+        "di_medae": 411.67741411659154,
+        "ef_mae": 4127.397226521657,
+        "ef_mape": 2.663534520904743,
+        "ef_medape": 2.2761561622551585,
+        "count": 774
+      }
+    },
+    "by_occupation": {
+      "Professional": {
+        "di_r2": 0.9944384919261186,
+        "di_mae": 724.1627263195392,
+        "di_rmse": 1209.6469305591083,
+        "di_medae": 421.09037821204356,
+        "ef_mae": 4344.976357917238,
+        "ef_mape": 2.336123195501015,
+        "ef_medape": 2.018170857126532,
+        "count": 1000
+      },
+      "Retired": {
+        "di_r2": 0.9885064441591781,
+        "di_mae": 664.5650165124629,
+        "di_rmse": 1076.3929371997974,
+        "di_medae": 412.7509340392371,
+        "ef_mae": 3987.390099074777,
+        "ef_mape": 2.411505566256693,
+        "ef_medape": 2.02642019704882,
+        "count": 992
+      },
+      "Self_Employed": {
+        "di_r2": 0.9874900187371543,
+        "di_mae": 725.2406320959361,
+        "di_rmse": 1298.1350689008086,
+        "di_medae": 391.4495242739722,
+        "ef_mae": 4351.4437925756165,
+        "ef_mape": 2.3043679674730266,
+        "ef_medape": 1.9886853265386195,
+        "count": 991
+      },
+      "Student": {
+        "di_r2": 0.9880197873411184,
+        "di_mae": 708.0096613763736,
+        "di_rmse": 1247.5697167619653,
+        "di_medae": 385.49070666909165,
+        "ef_mae": 4248.057968258242,
+        "ef_mape": 2.3859391120945665,
+        "ef_medape": 2.0442699878731507,
+        "count": 1017
+      }
+    },
+    "by_income_quintile": {
+      "Q1 (Lowest)": {
+        "di_r2": 0.9715658697765708,
+        "di_mae": 176.8693048936232,
+        "di_rmse": 226.73107331212896,
+        "di_medae": 139.0709219472667,
+        "ef_mae": 1061.2158293617392,
+        "ef_mape": 2.330521895437647,
+        "ef_medape": 2.027939691533801,
+        "count": 800
+      },
+      "Q2": {
+        "di_r2": 0.9547182312542648,
+        "di_mae": 354.54158595955084,
+        "di_rmse": 435.1945364343407,
+        "di_medae": 314.3771027299472,
+        "ef_mae": 2127.2495157573053,
+        "ef_mape": 2.4891877489281535,
+        "ef_medape": 2.2488849187172613,
+        "count": 800
+      },
+      "Q3": {
+        "di_r2": 0.9572539019955986,
+        "di_mae": 514.8652169792382,
+        "di_rmse": 639.7663011723333,
+        "di_medae": 449.9275277855854,
+        "ef_mae": 3089.191301875429,
+        "ef_mape": 2.356155138937908,
+        "ef_medape": 1.975872373410927,
+        "count": 800
+      },
+      "Q4": {
+        "di_r2": 0.9599397723633275,
+        "di_mae": 777.6962148495569,
+        "di_rmse": 974.6516627623403,
+        "di_medae": 662.2369099566222,
+        "ef_mae": 4666.177289097341,
+        "ef_mape": 2.3286507602452526,
+        "ef_medape": 1.8941794147777125,
+        "count": 800
+      },
+      "Q5 (Highest)": {
+        "di_r2": 0.9863918129450804,
+        "di_mae": 1703.7408207264648,
+        "di_rmse": 2394.1172214875014,
+        "di_medae": 1305.9757405681194,
+        "ef_mae": 10222.444924358793,
+        "ef_mape": 2.2935662689430383,
+        "ef_medape": 1.9823391861409172,
+        "count": 800
+      }
+    }
+  },
+  "permutation_importance": [
+    {
+      "feature": "Income",
+      "importance_mae_increase": 16219.294996200968,
+      "std": 144.95465315161852
+    },
+    {
+      "feature": "Loan_Repayment",
+      "importance_mae_increase": 2739.9761175651447,
+      "std": 40.10126502071709
+    },
+    {
+      "feature": "Education",
+      "importance_mae_increase": 2164.879895256533,
+      "std": 20.264025591062925
+    },
+    {
+      "feature": "City_Tier",
+      "importance_mae_increase": 1960.3289579460113,
+      "std": 38.51431374599035
+    },
+    {
+      "feature": "Eating_Out",
+      "importance_mae_increase": 785.6098046258494,
+      "std": 15.285372753758564
+    },
+    {
+      "feature": "Entertainment",
+      "importance_mae_increase": 763.4083249300544,
+      "std": 12.889384879366656
+    },
+    {
+      "feature": "Insurance",
+      "importance_mae_increase": 750.9703225346911,
+      "std": 12.848564471324758
+    },
+    {
+      "feature": "Miscellaneous",
+      "importance_mae_increase": 338.62002047601607,
+      "std": 7.781869101732823
+    },
+    {
+      "feature": "Occupation",
+      "importance_mae_increase": 0.12604230988202972,
+      "std": 0.21366256409581527
+    },
+    {
+      "feature": "Age",
+      "importance_mae_increase": 0.04446509842531441,
+      "std": 0.123840859864173
+    },
+    {
+      "feature": "Dependents",
+      "importance_mae_increase": -0.40916014925123817,
+      "std": 0.2881459523685895
+    }
+  ],
+  "shap_importance": [
+    {
+      "feature": "City_Tier_Tier_1",
+      "mean_abs_shap": 0.03873778213988211
+    },
+    {
+      "feature": "known_expenses_ratio",
+      "mean_abs_shap": 0.03481328111899838
+    },
+    {
+      "feature": "Loan_Repayment_ratio",
+      "mean_abs_shap": 0.02785302125589675
+    },
+    {
+      "feature": "City_Tier_Tier_3",
+      "mean_abs_shap": 0.01894972921389239
+    },
+    {
+      "feature": "Education_ratio",
+      "mean_abs_shap": 0.014090765928966999
+    },
+    {
+      "feature": "City_Tier_Tier_2",
+      "mean_abs_shap": 0.006125096017468924
+    },
+    {
+      "feature": "Insurance_ratio",
+      "mean_abs_shap": 0.0036259128202757234
+    },
+    {
+      "feature": "Entertainment_ratio",
+      "mean_abs_shap": 0.0032068757044656925
+    },
+    {
+      "feature": "Eating_Out_ratio",
+      "mean_abs_shap": 0.003095758837014886
+    },
+    {
+      "feature": "Miscellaneous_ratio",
+      "mean_abs_shap": 0.002151957788989027
+    },
+    {
+      "feature": "Insurance",
+      "mean_abs_shap": 0.0006508449622731617
+    },
+    {
+      "feature": "Eating_Out",
+      "mean_abs_shap": 0.0005158563763187829
+    },
+    {
+      "feature": "has_education",
+      "mean_abs_shap": 0.0003927422729823096
+    },
+    {
+      "feature": "Entertainment",
+      "mean_abs_shap": 0.0003356277963184567
+    },
+    {
+      "feature": "Education",
+      "mean_abs_shap": 0.00025020959050366565
+    },
+    {
+      "feature": "has_loan",
+      "mean_abs_shap": 0.00018780126473927507
+    },
+    {
+      "feature": "Occupation_Retired",
+      "mean_abs_shap": 0.00014783798849928297
+    },
+    {
+      "feature": "Age",
+      "mean_abs_shap": 9.8269846871823e-05
+    },
+    {
+      "feature": "Loan_Repayment",
+      "mean_abs_shap": 7.908264567938558e-05
+    },
+    {
+      "feature": "Occupation_Professional",
+      "mean_abs_shap": 7.586722996034123e-05
+    },
+    {
+      "feature": "Occupation_Self_Employed",
+      "mean_abs_shap": 6.669383220928616e-05
+    },
+    {
+      "feature": "log1p_income",
+      "mean_abs_shap": 6.444118465110119e-05
+    },
+    {
+      "feature": "Miscellaneous",
+      "mean_abs_shap": 5.752570276673322e-05
+    },
+    {
+      "feature": "income_per_member",
+      "mean_abs_shap": 5.342343200916176e-05
+    },
+    {
+      "feature": "Dependents",
+      "mean_abs_shap": 3.324679908240696e-05
+    },
+    {
+      "feature": "known_expenses_sum",
+      "mean_abs_shap": 1.7864354517561853e-05
+    },
+    {
+      "feature": "Occupation_Student",
+      "mean_abs_shap": 1.268301083453655e-05
+    },
+    {
+      "feature": "Income",
+      "mean_abs_shap": 9.457052885801608e-06
+    }
+  ],
+  "dataset_sha256": "bde4924ab4a0a49c5ce66918e5afa35511b49996ea502b9cdbf4b964736ad893"
+}

@@ -1,0 +1,227 @@
+{
+  "selected_model": "WeightedEnsemble",
+  "target_mode": "ensemble",
+  "used_ensemble": true,
+  "ensemble_weights": {
+    "Ridge": 0.893512199225982,
+    "CatBoost": 3.335810262749801e-17,
+    "HistGradientBoosting": 0.10648780077401793
+  },
+  "tuned_candidates": [
+    {
+      "model": "Ridge",
+      "target_mode": "ratio",
+      "best_params": {
+        "alpha": 2.551765971350429
+      },
+      "cv_metrics": {
+        "di_r2": 0.9890823977396955,
+        "di_mae": 718.0759605595673,
+        "di_rmse": 1204.784978497507,
+        "di_medae": 406.3122170972804,
+        "ef_mae": 4308.455763357404,
+        "ef_mape": 2.3653264600518105,
+        "ef_medape": 2.028079580674104
+      }
+    },
+    {
+      "model": "CatBoost",
+      "target_mode": "ratio",
+      "best_params": {
+        "iterations": 563,
+        "learning_rate": 0.0216231390544674,
+        "depth": 4,
+        "l2_leaf_reg": 6.46851557641131,
+        "subsample": 0.7344134631440742
+      },
+      "cv_metrics": {
+        "di_r2": 0.9887136257572142,
+        "di_mae": 722.137059586391,
+        "di_rmse": 1224.9634574604463,
+        "di_medae": 408.49208395414735,
+        "ef_mae": 4332.822357518346,
+        "ef_mape": 2.375957216840524,
+        "ef_medape": 2.0262720250654302
+      }
+    },
+    {
+      "model": "HistGradientBoosting",
+      "target_mode": "ratio",
+      "best_params": {
+        "max_iter": 320,
+        "learning_rate": 0.05320953001191241,
+        "max_leaf_nodes": 17,
+        "max_depth": 10,
+        "min_samples_leaf": 44,
+        "l2_regularization": 2.0120323135261104
+      },
+      "cv_metrics": {
+        "di_r2": 0.9887798458987518,
+        "di_mae": 723.630378516797,
+        "di_rmse": 1221.3645785726096,
+        "di_medae": 409.3702045756577,
+        "ef_mae": 4341.782271100782,
+        "ef_mape": 2.3863430106267223,
+        "ef_medape": 2.037945516890473
+      }
+    }
+  ],
+  "selected_cv_metrics": {
+    "di_r2": 0.989082729921743,
+    "di_mae": 717.9833492200714,
+    "di_rmse": 1204.7666497942118,
+    "di_medae": 407.3569691597038,
+    "ef_mae": 4307.9000953204295,
+    "ef_mape": 2.365482123588446,
+    "ef_medape": 2.0272197666872045
+  },
+  "conformal_alpha": 0.2,
+  "conformal_q80": 0.028019972227193015,
+  "training_ranges": {
+    "Income": {
+      "min": 1371.7634724518955,
+      "p01": 4603.081387133831,
+      "median": 30289.77914879897,
+      "p99": 195039.13899066762,
+      "max": 702792.8553676944
+    },
+    "Age": {
+      "min": 18.0,
+      "p01": 18.0,
+      "median": 41.0,
+      "p99": 64.0,
+      "max": 64.0
+    },
+    "Dependents": {
+      "min": 0.0,
+      "p01": 0.0,
+      "median": 2.0,
+      "p99": 4.0,
+      "max": 4.0
+    },
+    "Loan_Repayment": {
+      "min": 0.0,
+      "p01": 0.0,
+      "median": 0.0,
+      "p99": 19630.255552262064,
+      "max": 123080.68200873844
+    },
+    "Insurance": {
+      "min": 32.195606846313346,
+      "p01": 144.02631208754374,
+      "median": 1023.0681647944438,
+      "p99": 7244.680036084497,
+      "max": 32524.20157984656
+    },
+    "Eating_Out": {
+      "min": 39.43752347152829,
+      "p01": 142.8941665389245,
+      "median": 1036.4136708733895,
+      "p99": 7211.622543722996,
+      "max": 34406.10016620858
+    },
+    "Entertainment": {
+      "min": 45.42146875449333,
+      "p01": 140.69334171842604,
+      "median": 1023.1007244978624,
+      "p99": 7117.026755991786,
+      "max": 30092.058361266725
+    },
+    "Education": {
+      "min": 0.0,
+      "p01": 0.0,
+      "median": 1709.173134914769,
+      "p99": 14071.930193664926,
+      "max": 57928.02614723492
+    },
+    "Miscellaneous": {
+      "min": 24.744655542828607,
+      "p01": 77.92696679869256,
+      "median": 581.535381980678,
+      "p99": 4077.651403037673,
+      "max": 14853.210951944484
+    }
+  },
+  "train_rows": 16000,
+  "test_rows": 4000,
+  "random_state": 42,
+  "dataset_sha256": "bde4924ab4a0a49c5ce66918e5afa35511b49996ea502b9cdbf4b964736ad893",
+  "known_expense_columns": [
+    "Loan_Repayment",
+    "Insurance",
+    "Eating_Out",
+    "Entertainment",
+    "Education",
+    "Miscellaneous"
+  ],
+  "test_metrics": {
+    "di_r2": 0.9906789105425476,
+    "di_mae": 705.5426286816867,
+    "di_rmse": 1210.937266600688,
+    "di_medae": 402.70180849220264,
+    "ef_mae": 4233.255772090121,
+    "ef_mape": 2.3596163624984,
+    "ef_medape": 2.0196933890901936
+  },
+  "test_ef_coverage": 0.80425,
+  "top_factors": [
+    {
+      "feature": "Income",
+      "permutation_mae_increase": 16219.294996200968
+    },
+    {
+      "feature": "Loan_Repayment",
+      "permutation_mae_increase": 2739.9761175651447
+    },
+    {
+      "feature": "Education",
+      "permutation_mae_increase": 2164.879895256533
+    },
+    {
+      "feature": "City_Tier",
+      "permutation_mae_increase": 1960.3289579460113
+    },
+    {
+      "feature": "Eating_Out",
+      "permutation_mae_increase": 785.6098046258494
+    },
+    {
+      "feature": "Entertainment",
+      "permutation_mae_increase": 763.4083249300544
+    }
+  ],
+  "top_shap_factors": [
+    {
+      "feature": "City_Tier_Tier_1",
+      "mean_abs_shap": 0.03873778213988211
+    },
+    {
+      "feature": "known_expenses_ratio",
+      "mean_abs_shap": 0.03481328111899838
+    },
+    {
+      "feature": "Loan_Repayment_ratio",
+      "mean_abs_shap": 0.02785302125589675
+    },
+    {
+      "feature": "City_Tier_Tier_3",
+      "mean_abs_shap": 0.01894972921389239
+    },
+    {
+      "feature": "Education_ratio",
+      "mean_abs_shap": 0.014090765928966999
+    },
+    {
+      "feature": "City_Tier_Tier_2",
+      "mean_abs_shap": 0.006125096017468924
+    },
+    {
+      "feature": "Insurance_ratio",
+      "mean_abs_shap": 0.0036259128202757234
+    },
+    {
+      "feature": "Entertainment_ratio",
+      "mean_abs_shap": 0.0032068757044656925
+    }
+  ]
+}
